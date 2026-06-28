@@ -1,0 +1,1 @@
+# getsao-de-condominio-2.0
